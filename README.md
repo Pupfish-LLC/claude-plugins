@@ -15,10 +15,20 @@ Claude Code plugin marketplace by [Pupfish Analytics](https://pupfish.io).
 
 ```
 /plugin marketplace add Pupfish-LLC/claude-plugins
-/plugin install qlik-toolkit@pupfish
+/plugin install qlik-advisor@pupfish
 ```
 
 ## Available Plugins
+
+### [Qlik Advisor by Pupfish](https://github.com/Pupfish-LLC/qlik-advisor)
+
+Make Claude better at Qlik. Five skills that give Claude the Qlik knowledge it's missing, checked against Qlik's documentation and tested in Qlik Cloud.
+
+- Load scripts and data models, expressions and set analysis, sheets and charts, Qlik Cloud administration, and Qlik Answers
+- On 21 hard Qlik problems, Claude Opus solved 10 percent alone and 68 percent with the plugin
+- Text only, with no programs, hooks or servers
+
+Install: `/plugin install qlik-advisor@pupfish`
 
 ### [qlik-toolkit](https://github.com/Pupfish-LLC/qlik-toolkit)
 
