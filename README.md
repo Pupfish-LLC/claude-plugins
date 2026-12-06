@@ -43,7 +43,7 @@ Install: `/plugin install model-picker@pupfish`
 
 ## Moving from qlik-toolkit or qlik-agents
 
-qlik-toolkit and qlik-agents are no longer listed here. Qlik Advisor by Pupfish replaces both, with skills rewritten and tested on hard Qlik problems. It has no agents, pipeline or script check hook. If you have either one installed, it keeps working but gets no updates. To switch:
+qlik-toolkit and qlik-agents are no longer listed here. Qlik Advisor by Pupfish replaces both, with skills rewritten and tested on hard Qlik problems. It has no agents, pipeline or script check hook yet. Many of the agentic components that were in qlik-agents will gradually be incorporated into Qlik Advisor. If you have either one installed, it keeps working but gets no updates. To switch:
 
 1. Uninstall the old plugin: `/plugin uninstall qlik-toolkit@pupfish` or `/plugin uninstall qlik-agents@pupfish`
 2. Update this marketplace: `/plugin marketplace update pupfish`
