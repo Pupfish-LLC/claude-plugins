@@ -30,14 +30,6 @@ Make Claude better at Qlik. Five skills that give Claude the Qlik knowledge it's
 
 Install: `/plugin install qlik-advisor@pupfish`
 
-### [qlik-agents](https://github.com/Pupfish-LLC/qlik-agents)
-
-A multi-agent development pipeline for Qlik Sense. You provide source materials and requirements; the pipeline produces production-grade load scripts, expressions, visualization specs, QA reports, and documentation through a structured 9-phase workflow with approval gates and execution validation.
-
-Most Qlik developers will prefer [Qlik Advisor by Pupfish](https://github.com/Pupfish-LLC/qlik-advisor) for ad-hoc work. Reach for `qlik-agents` when you want the full structured pipeline from requirements through documentation.
-
-Install: `/plugin install qlik-agents@pupfish`
-
 ### [model-picker](https://github.com/Pupfish-LLC/model-picker)
 
 Use the right Claude model for the job. Ask Claude which model and effort level a piece of work needs, from Haiku 5.5 to Fable 5.2, and get one clear pick with the reason behind it.
@@ -49,11 +41,11 @@ Use the right Claude model for the job. Ask Claude which model and effort level 
 
 Install: `/plugin install model-picker@pupfish`
 
-## Moving from qlik-toolkit
+## Moving from qlik-toolkit or qlik-agents
 
-qlik-toolkit is no longer listed here. Qlik Advisor by Pupfish replaces it, with skills rewritten and tested on hard Qlik problems. It has no agents and no script check hook. If you have qlik-toolkit installed, it keeps working but gets no updates. To switch:
+qlik-toolkit and qlik-agents are no longer listed here. Qlik Advisor by Pupfish replaces both, with skills rewritten and tested on hard Qlik problems. It has no agents, pipeline or script check hook. If you have either one installed, it keeps working but gets no updates. To switch:
 
-1. Uninstall it: `/plugin uninstall qlik-toolkit@pupfish`
+1. Uninstall the old plugin: `/plugin uninstall qlik-toolkit@pupfish` or `/plugin uninstall qlik-agents@pupfish`
 2. Update this marketplace: `/plugin marketplace update pupfish`
 3. Install the new plugin: `/plugin install qlik-advisor@pupfish`
 

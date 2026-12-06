@@ -36,19 +36,6 @@
       "category": "data-analytics"
     },
     {
-      "name": "qlik-agents",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/Pupfish-LLC/qlik-agents.git"
-      },
-      "description": "A multi-agent development pipeline for Qlik Sense. You provide source materials and requirements; the pipeline produces production-grade load scripts, expressions, visualization specs, QA reports, and documentation through a structured 9-phase workflow. Most users should prefer qlik-advisor for ad-hoc work.",
-      "version": "0.1.0",
-      "author": {
-        "name": "Pupfish Analytics"
-      },
-      "license": "Proprietary"
-    },
-    {
       "name": "model-picker",
       "source": {
         "source": "url",
