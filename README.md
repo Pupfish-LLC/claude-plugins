@@ -1,6 +1,6 @@
 # Pupfish Plugins
 
-Claude Code plugin marketplace by [Pupfish Analytics](https://pupfish.io).
+Claude Code plugin marketplace by [Pupfish](https://pupfish.io).
 
 ## Installation
 
@@ -53,4 +53,4 @@ If you still have `pupfish-qlik`, the older name of qlik-toolkit, uninstall it t
 
 ## Author
 
-[Pupfish Analytics](https://pupfish.io)
+[Pupfish](https://pupfish.io)
