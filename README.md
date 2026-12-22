@@ -32,7 +32,7 @@ Install: `/plugin install qlik-advisor@pupfish`
 
 ### [model-picker](https://github.com/Pupfish-LLC/model-picker)
 
-Use the right Claude model for the job. Ask Claude which model and effort level a piece of work needs, from Haiku 5.5 to Fable 5.2, and get one clear pick with the reason behind it.
+Use the right Claude model for the job. Ask Claude which model and effort level a piece of work needs, from Haiku 5.5 to Fable 5.2, including Opus 5.6 and Sonnet 5.6, and get one clear pick with the reason behind it.
 
 - One skill that matches a task to a model and effort level, based on the stakes, the kind of work and how you pay for Claude
 - The published evidence behind each pick, with sources and dates
