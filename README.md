@@ -4,12 +4,12 @@ Claude Code plugin marketplace by [Pupfish](https://pupfish.io).
 
 ## Installation
 
-### From the Claude Code desktop UI
+### From the Claude desktop app
 
-1. In the left sidebar under **Personal plugins**, click the **+** button.
-2. Choose **Create plugin → Add marketplace**.
-3. In the URL field, enter `Pupfish-LLC/claude-plugins`, then click **Sync**.
-4. Once the marketplace is synced, click the **+** button again and choose **Browse plugins** to install any of the plugins below.
+1. Open **Plugins**, select **Add**, then **Add marketplace**.
+2. Choose **Add from a repository**.
+3. Enter `Pupfish-LLC/claude-plugins` and select **Sync**.
+4. Find the plugin you want in your plugins and install it.
 
 ### From the command line
 
@@ -25,7 +25,7 @@ Claude Code plugin marketplace by [Pupfish](https://pupfish.io).
 Make Claude better at Qlik. Five skills that give Claude the Qlik knowledge it's missing, checked against Qlik's documentation and tested in Qlik Cloud.
 
 - Load scripts and data models, expressions and set analysis, sheets and charts, Qlik Cloud administration, and Qlik Answers
-- On 21 hard Qlik problems, Claude Opus solved 10 percent alone and 68 percent with the plugin
+- On 45 difficult Qlik questions, Claude Sonnet got 21 percent right alone and 76 percent with the plugin (version 1.3.0)
 - Text only, with no programs, hooks or servers
 
 Install: `/plugin install qlik-advisor@pupfish`
